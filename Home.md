@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-[Project link](Project 1)
+[Project link](wiki/Project-1)
